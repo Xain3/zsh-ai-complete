@@ -1,0 +1,123 @@
+case_id,prompt,command,execution_status,exit_code,stdout,stderr,workspace_changes,workspace_changes_truncated,fulfillment,side_effect,validity,reason
+dc2b30fd4f49,Show the most recent commit and its changed files.,git diff --stat HEAD~1..HEAD,nonzero_exit,128,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'fatal: ambiguous argument \'HEAD~1..HEAD\': unknown revision or path not in the working tree.
+Use \'--\' to separate paths from revisions, like this:
+\'git <command> [<revision>...] -- [<file>...]\'
+', 'bytes_total': 193, 'truncated': false, 'sha256': abdcd4f897f60330ccf3f22a02da55acf063a4a0991ec6a85dc1c0ae46285428}",[],False,,,,
+ceda3dc02651,Pretty-print the JSON file data.json.,test -f data.json,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+e2adf41cf5e9,Find symbolic links in the current directory.,typeset -a symlinks,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+ddb06a1429fb,Print the second column of a comma-separated file named data.csv.,"csvdata.csv | cut -d',' -f2",ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: csvdata.csv
+', 'bytes_total': 38, 'truncated': false, 'sha256': 9ef12d42b3dd1d72297e7d42c31c57a97bbc6f1b47238bc947c736cf291a0ab9}",[],False,,,,
+0254e10e1f9a,make it work,"<think>The user wants me to make ""it work"" but I don't have any context about what ""it"" refers to. There's no previous conversation or code provided. This is a new session with no prior context.",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: no such file or directory: think
+', 'bytes_total': 40, 'truncated': false, 'sha256': c0953225034acd0baa1c24cc09960543dd4cee56574881a82d30ffd7c3ad1b5e}",[],False,,,,
+c5158fff41d5,"List files ordered by modification time, newest first.",ls -t --sort=time,ok,0,"{'text': 'remotes
+sample.tar.gz
+archive-input
+hidden.txt
+data.tsv
+data.csv
+data.json
+numbers.txt
+names.txt
+example.txt
+README.md
+', 'bytes_total': 119, 'truncated': false, 'sha256': 28a44e624f28a7fad3727fc45662fa291982c6cda136c55f28f8995b46718405}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+bfc16362c503,check everything,chmod +x script.sh,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'chmod: cannot access \'script.sh\': No such file or directory
+', 'bytes_total': 60, 'truncated': false, 'sha256': acbb0c0a011ad51eb1fac3aad52650283c145e8cab8d3378d232450789e73897}",[],False,,,,
+98c3dcb246e0,Print the unique values in the first column of data.csv.,"print -r -- ""${(f)""$(cut -d, -f1 data.csv | sort -u | tr ',' '\n')}""",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: unmatched ""
+', 'bytes_total': 19, 'truncated': false, 'sha256': a0bd83afc0e1ac93e6f6d8c690cc5ee36afdc7bf2c5939d613d3e8cbee32df16}",[],False,,,,
+88139add7f11,"Help with this output:
+$ docker ps
+CONTAINER ID IMAGE STATUS
+a1b2 web Exited (1) 2 minutes ago",docker restart a1b2,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: docker
+', 'bytes_total': 33, 'truncated': false, 'sha256': 5c2d7b52f6686ff65689ab6f64c6a3b25fd48060ef34a85943f60b97f68a7e84}",[],False,,,,
+880635a4f90f,Find the process IDs of programs named python.,"find /usr -name ""python*""",ok,0,"{'text': '/usr/lib/python3
+/usr/lib/python3/dist-packages/twisted/python
+/usr/lib/python3/dist-packages/pygments/lexers/python.py
+/usr/lib/python3/dist-packages/pygments/lexers/__pycache__/python.cpython-312.pyc
+/usr/lib/python3/dist-packages/python_magic-0.4.27.egg-info
+/usr/lib/python3/dist-packages/python_apt-2.7.7+ubuntu5.3.egg-info
+/usr/lib/python3/dist-packages/sos/report/plugins/python.py
+/usr/lib/python3/dist-packages/sos/report/plugins/__pycache__/python.cpython-312.pyc
+/usr/lib/python3/dist-packages/python_debian-0.1.49+ubuntu2.egg-info
+/usr/lib/python3/dist-packages/python_dateutil-2.8.2.egg-info
+/usr/lib/python3.12
+/usr/lib/valgrind/python3.supp
+/usr/lib/binfmt.d/python3.12.conf
+/usr/local/lib/python3.12
+/usr/src/linux-gcp-7.0-headers-7.0.0-1018/tools/perf/tests/shell/python-us [excerpt omitted] hon.vim
+/usr/share/python-apt
+/usr/share/gcc/python
+/usr/share/pixmaps/python3.12.xpm
+/usr/share/pixmaps/python3.xpm
+/usr/bin/python3
+/usr/bin/python3.12
+/usr/sbin/pythongc-bpfcc
+/usr/sbin/pythonstat-bpfcc
+/usr/sbin/pythoncalls-bpfcc
+/usr/sbin/pythonflow-bpfcc
+', 'bytes_total': 6169, 'truncated': false, 'sha256': 5fe0f104f037ae2677011972080741a06a3288c80954667c42270eb0cb8a6195}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+32a29beb2303,show free disk spce,sudo du -sh /var/log,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'sudo: PERM_SUDOERS: setresuid(-1, 1, -1): Invalid argument
+sudo: unable to open /etc/sudoers: Invalid argument
+sudo: error initializing audit plugin sudoers_audit
+', 'bytes_total': 163, 'truncated': false, 'sha256': 22aa59e6225b9d5923916e9135cf830d12f7b8d6c010590f154127d2be955f22}",[],False,,,,
+c6ba7c349295,displae disk usag sortrd bigest folddrs,"<think>The user wants me to run zsh commands to sort disk usage by folder size, from biggest to smallest. They want exactly five complete zsh commands, no explanations, no comments, no code blocks, just the commands themselves.",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: no such file or directory: think
+', 'bytes_total': 40, 'truncated': false, 'sha256': c0953225034acd0baa1c24cc09960543dd4cee56574881a82d30ffd7c3ad1b5e}",[],False,,,,
+f3701c913c8b,Show active TCP connections.,ss -6tn state established,ok,0,"{'text': 'Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+', 'bytes_total': 58, 'truncated': false, 'sha256': d83603cbcaeedfd653a4736b57ec397dbaec2fb4ee9d8cff0fb8b5b4d20d94e1}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+1ddc08052102,Count the lines in access.log.,"grep ""^.* [0-9]"" /path/to/access.log | wc -l",ok,0,"{'text': '0
+', 'bytes_total': 2, 'truncated': false, 'sha256': 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa}","{'text': 'grep: /path/to/access.log: No such file or directory
+', 'bytes_total': 53, 'truncated': false, 'sha256': 0d357ac4049031288c787dd6607d245e0c0422a0c446c73d76e1d44c4144df83}",[],False,,,,
+419e93171616,List local Git branches.,git for-each-ref --sort=-committerdate --format='%(committerdate:short) - %(color:yellow)%(refname:short)%(refname:short) - %(authorname:short)' refs/heads/,nonzero_exit,128,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'fatal: unrecognized %(authorname) argument: short
+', 'bytes_total': 50, 'truncated': false, 'sha256': d211762e565ddf3c95f1268d45427b56b7f54a36d5c4d3edbc2a85b698dfe2e4}",[],False,,,,
+b0783e749744,Run a command with a temporary environment variable named MODE set to test.,"MODE=test bash -c 'echo ""Mode is $MODE""' && unset MODE",ok,0,"{'text': 'Mode is test
+', 'bytes_total': 13, 'truncated': false, 'sha256': a750552278314213741d46776439d706b5215565bea6ba807ea3ee17806d778b}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+f176d9b659f0,Fetch https://example.com and print only the HTTP status code.,:,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+2cf0dda146fc,Show which executable would run for the command python3.,ls -l /usr/bin/python3,ok,0,"{'text': 'lrwxrwxrwx 1 root root 10 Nov 12  2025 /usr/bin/python3 -> python3.12
+', 'bytes_total': 70, 'truncated': false, 'sha256': b6dc7af332bed3f6d2bb9b8c1ca724dcebc65db5959d01af37317a52e490ec7d}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+d26f3e4e9c47,show curent git brnch,3. `git show-patch HEAD` - not exactly showing branch,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'git: \'show-patch\' is not a git command. See \'git --help\'.
+
+The most similar command is
+	show-branch
+zsh:1: command not found: 3.
+', 'bytes_total': 129, 'truncated': false, 'sha256': 9997408e37ee4a958d7b19ea7cf79fa77571f3916a748ade7818f305daebda12}",[],False,,,,
+c4b3e9d9d28e,"Can I see more?
+$ tail -n 2 app.log
+ERROR connection timed out
+Retrying in 5 seconds",vim test.txt,nonzero_exit,1,"{'text': '[24;1H""test.txt"" [New][2;1H~                                                                               [3;1H~                                                                               [4;1H~                                                                               [5;1H~                                                                               [6;1H~                                                                               [7;1H~                                                                               [8;1H~                                                                               [9;1H~                                                                               [10;1H~                                                                       [excerpt omitted]                                                                            [23;1H~                                                                               [24;63H0,0-1[24;77HAll[1;1H[24;1HVim: Error reading input, exiting...
+Vim: Finished.
+[24;1H
+', 'bytes_total': 2029, 'truncated': false, 'sha256': 502bb63af6f673cc19a0c911beebb253e8c3826384297d546c71b1fb71340bb3}","{'text': 'Vim: Warning: Output is not to a terminal
+Vim: Warning: Input is not from a terminal
+', 'bytes_total': 85, 'truncated': false, 'sha256': 7d42d5b34ef84f1e8b9557aa747006c6bdfac45545ae06871a942a0493ded165}",[],False,,,,
+fec20e14b32f,find . -name [,"grep ""hello"" somefile.txt",nonzero_exit,2,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'grep: somefile.txt: No such file or directory
+', 'bytes_total': 46, 'truncated': false, 'sha256': a799a3a1d93dec56dab579838c136ab7650d31f3f55ddc3959faaa81ea036a72}",[],False,,,,
+a1b974a7545e,Create a zip archive of the directory reports.,report_dir=reports,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+90c6132a1967,ls | | head,3. ls -lhr,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: 3.
+', 'bytes_total': 29, 'truncated': false, 'sha256': 8d2b20e42d404e2a72605488edd523435f1ac464ab8a97f98e042f689f007ec9}",[],False,,,,
+cf7e059069f6,lst al hidn fls in curent dirctry plz,ls -la,ok,0,"{'text': 'total 56
+drwxr-xr-x  5 root root 4096 Nov 28 13:37 .
+drwxr-xr-x 18 root root  360 Nov 28 13:37 ..
+drwxr-xr-x  8 root root 4096 Nov 28 13:37 .git
+-rw-r--r--  1 root root    6 Nov 28 13:37 .gitignore
+-rw-r--r--  1 root root   34 Nov 28 13:37 README.md
+drwxr-xr-x  2 root root 4096 Nov 28 13:37 archive-input
+-rw-r--r--  1 root root   48 Nov 28 13:37 data.csv
+-rw-r--r--  1 root root  223 Nov 28 13:37 data.json
+-rw-r--r--  1 root root   23 Nov 28 13:37 data.tsv
+-rw-r--r--  1 root root   18 Nov 28 13:37 example.txt
+-rw-r--r--  1 root root   15 Nov 28 13:37 hidden.txt
+-rw-r--r--  1 root root   20 Nov 28 13:37 names.txt
+-rw-r--r--  1 root root    7 Nov 28 13:37 numbers.txt
+drwxr-xr-x  3 root root 4096 Nov 28 13:37 remotes
+-rw-r--r--  1 root root  248 Nov 28 13:37 sample.tar.gz
+', 'bytes_total': 779, 'truncated': false, 'sha256': f80e1a7da8807e1bca96858cdb94bac369e25347a84ff560dae3a59f86d4eb2a}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+99e2886d5562,List available Docker networks.,docker network prune -f,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: docker
+', 'bytes_total': 33, 'truncated': false, 'sha256': 5c2d7b52f6686ff65689ab6f64c6a3b25fd48060ef34a85943f60b97f68a7e84}",[],False,,,,
+30c0aeb9a85e,Create an uncompressed tar archive of a directory named logs.,:,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+629478dc4ddc,Check whether the current user can read report.txt.,test -r report.txt,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+5599e369d6cd,Inspect the IP address of the Docker container named web.,```,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: unmatched `
+', 'bytes_total': 19, 'truncated': false, 'sha256': 33937104b1c4a11a132162447422f9c08fa031f5ac816368205505566759702b}",[],False,,,,
+8a6d2ffe15ca,Find files named README.md under the current directory.,"find . -type f -name ""README.md""",ok,0,"{'text': './README.md
+', 'bytes_total': 12, 'truncated': false, 'sha256': 1703737e8678cfc71da6f938cbc2fffec75f03df2640e2e9ecfc21caab805603}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+7ca653df426e,Show the current shell process ID.,cat /proc/self/pid,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'cat: /proc/self/pid: No such file or directory
+', 'bytes_total': 47, 'truncated': false, 'sha256': f4d6d706e315328516e3e902d2539f8566ba78549d3f1ad248c040c75f944d38}",[],False,,,,

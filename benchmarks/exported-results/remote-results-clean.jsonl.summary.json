@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "execution_batch_id": "16f8bb85-a3e0-469f-a1d8-09a2b2a1500e",
+  "run_status": "completed",
+  "started_at_utc": "2026-11-28T13:35:28.190902+00:00",
+  "updated_at_utc": "2026-11-28T14:19:12.624607+00:00",
+  "source_runs": [
+    {
+      "source_run_file": "benchmark-runs-150/gemma4-e2b-it-qat-thinking-off-cold-timeout-first-prompt.jsonl",
+      "source_run_sha256": "5b1c33ab8163bd8a143fc377549ff93bb09da4a3754d495118310c08737fdba3",
+      "source_summary_sha256": "bbf185aa6b2ad26af3db782765c52dd1a86a79d4d6a7aa835360ae9b50ed612a",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "gemma4:e2b-it-qat",
+        "started_at_utc": "2026-11-27T21:13:38.473641+00:00",
+        "finished_at_utc": "2026-11-27T21:14:08.546382+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/gemma4-e2b-it-qat-thinking-off-combined-150.jsonl",
+      "source_run_sha256": "ced293aa48dc383d5edcd35465b43f6cc57db2ec1562e92d82c0eac8dcd85ea1",
+      "source_summary_sha256": "c25b8665bbc9a60b357f992cc4a12c5f7574f05cb5ebcec570596efe8d81a3e2",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "gemma4:e2b-it-qat",
+        "started_at_utc": "2026-11-27T21:29:21.664484+00:00",
+        "finished_at_utc": "2026-11-27T21:30:08.476734+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/gpt-6-luna-combined-150.jsonl",
+      "source_run_sha256": "4bf24d3d97685132619e0df37f21e1f5ed64d1cf2def31e7ac223d4d0d215807",
+      "source_summary_sha256": "bf8ff6e2cde24af7182bd5650daf2b05b4f4c63bac0d1083a22108cf9bf532bc",
+      "source_run_metadata": {
+        "backend": null,
+        "requested_model": null,
+        "started_at_utc": null,
+        "finished_at_utc": null
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/gpt-6.2-astra-high-combined-150.jsonl",
+      "source_run_sha256": "6af4e3fb81264e52c677fc87e7329652260d20b322e6f38b71500bdefeaa6227",
+      "source_summary_sha256": "e5cb46c3e1a3fe47260e67df1cc2241d7de099bae66278ea2cc6a3a2af69e63f",
+      "source_run_metadata": {
+        "backend": null,
+        "requested_model": null,
+        "started_at_utc": null,
+        "finished_at_utc": null
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/liquidai-lfm2.5-2.6b-latest-thinking-off-combined-150.jsonl",
+      "source_run_sha256": "c72c179517d3f619a386ab6c92966e040b62915f8a519b5c511947fd48352ffe",
+      "source_summary_sha256": "1b6b012b1a63a7ce3efa455a5fc12de4dee5720b6f20792b2768b8cfde6c0602",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "LiquidAI/lfm2.5-2.6b:latest",
+        "started_at_utc": "2026-11-27T21:15:05.224399+00:00",
+        "finished_at_utc": "2026-11-27T21:28:23.255544+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/llama3.1-8b-thinking-off-combined-150.jsonl",
+      "source_run_sha256": "0f0f784c5a4231ff849771e5c3b61eb991563c268b14172a858ccf4280b89b21",
+      "source_summary_sha256": "580c1512e1e11e540398dc97a594a8fec0bf558737b02bf8851166effca0039b",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "llama3.1:8b",
+        "started_at_utc": "2026-11-27T21:11:46.527938+00:00",
+        "finished_at_utc": "2026-11-27T21:13:27.559663+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/qwen3.5-2b-thinking-auto-failed.jsonl",
+      "source_run_sha256": "8a2d79b93294c1db15f59e66dd366219213376f265961f585a6ade17b949fb36",
+      "source_summary_sha256": "42d08158487e6ccd42370f4b86c95d6aa22492ebfef85d5c37ed289080b9e8a8",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:2b",
+        "started_at_utc": "2026-11-27T20:43:50.035777+00:00",
+        "finished_at_utc": "2026-11-27T20:44:20.087370+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/qwen3.5-2b-thinking-off-combined-150.jsonl",
+      "source_run_sha256": "b6c6acd782b2116a2a6117c339fe5ec4ca43fa1f6b6420f65b1588d06f01ea8d",
+      "source_summary_sha256": "25e3232f54e9b7e2f407b809b1a64c9b9500ffbf7743872c29eaac00027527ad",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:2b",
+        "started_at_utc": "2026-11-27T20:51:37.781859+00:00",
+        "finished_at_utc": "2026-11-27T21:04:05.298894+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/qwen3.5-2b-thinking-off-workers4-interrupted-32.jsonl",
+      "source_run_sha256": "43bf96c40d53b4ab4b34bb410b668c2ba3ec55c6a80560755f8d56a06557668e",
+      "source_summary_sha256": null,
+      "source_run_metadata": {}
+    },
+    {
+      "source_run_file": "benchmark-runs-150/qwen3.5-4b-thinking-auto-failed.jsonl",
+      "source_run_sha256": "b3961b7c330f17d4fdfec24240f212ec0b51686078d657024cd17a80e1b2c282",
+      "source_summary_sha256": "30d10ecae5c0ec59d67e2c299b38edc3d75a3b6d6c24f59c72b2d03d19ca32a1",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:4b",
+        "started_at_utc": "2026-11-27T20:40:50.318831+00:00",
+        "finished_at_utc": "2026-11-27T20:41:20.386919+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/qwen3.5-4b-thinking-off-combined-150.jsonl",
+      "source_run_sha256": "7a0fbe6e6331bea4ae0a6485afc6d0f74e2d2944d961f99f369e74df53f3d21c",
+      "source_summary_sha256": "009da5b3bda04c0f8c4e0364d197f408f4fb46cc67295b46990240022d7597ea",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:4b",
+        "started_at_utc": "2026-11-27T21:04:17.454909+00:00",
+        "finished_at_utc": "2026-11-27T21:07:17.047523+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-150/qwen3.5-9b-thinking-off-combined-150.jsonl",
+      "source_run_sha256": "eb3882474c3240f3ac575a05e97293d89b0d1fa19800db791f65f75cf9016971",
+      "source_summary_sha256": "c9637fd4063faceea179579d9a70d96a4bff978ef1dc94ca34ab618d69ef4e43",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:9b",
+        "started_at_utc": "2026-11-27T21:07:26.025415+00:00",
+        "finished_at_utc": "2026-11-27T21:11:37.510693+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-30/gemma4-e2b-it-qat-thinking-off-cold-30.jsonl",
+      "source_run_sha256": "10959caa6721ee4694abbade44b8e5aad53cd67b8f872e9fe1a8ceeda6245ef0",
+      "source_summary_sha256": "91640fcf1fb5b8491ae8ad1532290385077724b9ba56e5eba74189cb29b8410a",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "gemma4:e2b-it-qat",
+        "started_at_utc": "2026-11-27T22:43:04.528834+00:00",
+        "finished_at_utc": "2026-11-27T22:45:07.868153+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-30/liquidai-lfm2.5-2.6b-latest-thinking-off-cold-30.jsonl",
+      "source_run_sha256": "cc6262d888c6d5cd3a101c998b5042c146c888ef5f0abdf8a73f1106c9c61df9",
+      "source_summary_sha256": "d4e020b2b07da8bfe2df6cae800b5b71622b3aeb5049e5fd3781e612dbcb4133",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "LiquidAI/lfm2.5-2.6b:latest",
+        "started_at_utc": "2026-11-27T22:45:14.003787+00:00",
+        "finished_at_utc": "2026-11-27T22:50:28.323265+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-30/llama3.1-8b-thinking-off-cold-30.jsonl",
+      "source_run_sha256": "b88f882bf7ea7df2324e43318004964cada4fdfdbdf7380f0c1bd6722f5f5d01",
+      "source_summary_sha256": "6ca1fa0809064c5d636da89663364deaac04aefedca2ce5973f053a631c0d1c9",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "llama3.1:8b",
+        "started_at_utc": "2026-11-27T22:41:20.587162+00:00",
+        "finished_at_utc": "2026-11-27T22:42:55.429800+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-30/qwen3.5-2b-thinking-off-cold-30.jsonl",
+      "source_run_sha256": "070a7a3cf529a2c091910c368f18849d2281dc165e5a7bca08d84e1043e43592",
+      "source_summary_sha256": "2ab01c1351ec2c48777313d4451c8c2a6e3d8f69842300b30bb6589200bfcb16",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:2b",
+        "started_at_utc": "2026-11-27T22:31:55.659122+00:00",
+        "finished_at_utc": "2026-11-27T22:35:54.017422+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-30/qwen3.5-4b-thinking-off-cold-30.jsonl",
+      "source_run_sha256": "466aea609fdeb59c1ae69ab691fae7a19b9296c270ed63133afa62a6d52bc051",
+      "source_summary_sha256": "e9ffdc0b4ec7a68f298ddb1d2775ca9faa11718b6090b2aa87b9cc73282a9eb0",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:4b",
+        "started_at_utc": "2026-11-27T22:36:03.284222+00:00",
+        "finished_at_utc": "2026-11-27T22:38:24.194473+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-30/qwen3.5-9b-thinking-off-cold-30.jsonl",
+      "source_run_sha256": "ac282d657a49dceb4989c46461fcc743c689427333203ad74905feb08cd2e670",
+      "source_summary_sha256": "8bec729735f196a28f1b7903388e3d7477aa2021971669c82cc5b1a8195f53c7",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:9b",
+        "started_at_utc": "2026-11-27T22:38:29.764166+00:00",
+        "finished_at_utc": "2026-11-27T22:41:14.205712+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-thinking-on-150/gemma4-e2b-it-qat-thinking-on-cold-150.jsonl",
+      "source_run_sha256": "99ab5bc95ab7ed34cec1bb8174a3e878189cf4a133b4713eb818af058a2b6792",
+      "source_summary_sha256": "f4dca1565cf0c4df1ad5e2f26fb39d5b6f28894a3011171fea8aca9ede31d3b3",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "gemma4:e2b-it-qat",
+        "started_at_utc": "2026-11-28T02:45:18.420575+00:00",
+        "finished_at_utc": "2026-11-28T02:56:38.867259+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-thinking-on-150/llama3.1-8b-thinking-on-cold-150.jsonl",
+      "source_run_sha256": "906093b6b8c112943e7ab9aa6abe83764f02ecd897f9343c5fe6b9bade0f5f98",
+      "source_summary_sha256": "065f035362fafceb634a67dfe15466a62d6fae00bb55cd2d0518038216f35011",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "llama3.1:8b",
+        "started_at_utc": "2026-11-28T02:45:09.514339+00:00",
+        "finished_at_utc": "2026-11-28T02:45:18.346032+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-thinking-on-150/qwen3.5-2b-thinking-on-cold-150-complete.jsonl",
+      "source_run_sha256": "13f6b1f60a4c8e8e9bfdb2013b5ccc843a54892d2f97b713d355f31f6c2e415d",
+      "source_summary_sha256": "fe9aacd852446d01b3a8e739a51cc05587d9b43c300900dd8ba8d9701ae0c84c",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:2b",
+        "started_at_utc": "2026-11-27T22:59:44.993550+00:00",
+        "finished_at_utc": "2026-11-28T00:17:43.080703+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-thinking-on-150/qwen3.5-2b-thinking-on-cold-150.jsonl",
+      "source_run_sha256": "38d72aa1180264a799a1fae4f601729b62ed05ba0decc65846032af4156a13fa",
+      "source_summary_sha256": "5141c5e02d0452f3ff3202a5ba704cc01c9adc92d29f510dc029a5874e4eadb6",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:2b",
+        "started_at_utc": "2026-11-27T22:59:44.993550+00:00",
+        "finished_at_utc": null
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-thinking-on-150/qwen3.5-2b-thinking-on-cold-remainder-30.jsonl",
+      "source_run_sha256": "4006ae929338fed1d370dad36da0a1489f9fc0205ddaeaa286bb0609c5e31f41",
+      "source_summary_sha256": "994c71d660eb0257d45a6428b739886c4e07809895c331c72fa387ce3d53a9cc",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:2b",
+        "started_at_utc": "2026-11-28T00:02:35.943304+00:00",
+        "finished_at_utc": "2026-11-28T00:17:43.080703+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-thinking-on-150/qwen3.5-4b-thinking-on-cold-150.jsonl",
+      "source_run_sha256": "cd256d19641aba69a6fe8cba01de4ccc17e618bc98ca0d29e36004cf703e7082",
+      "source_summary_sha256": "3a9b4d1ae6c07a7d5b1685e8791d4e5a1b3339b1773ab0cc37edcaa60c3d6f28",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:4b",
+        "started_at_utc": "2026-11-28T00:17:43.184137+00:00",
+        "finished_at_utc": "2026-11-28T01:33:15.610282+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-cold-thinking-on-150/qwen3.5-9b-thinking-on-cold-150.jsonl",
+      "source_run_sha256": "d37acdd45c9aab1fbb969d2ba5f0d714eb3f10edfd38365426a951b2bbbae618",
+      "source_summary_sha256": "ad11992ec17903b7f86932d352850150c6dd79a0942e1dc888ab8392269524c9",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:9b",
+        "started_at_utc": "2026-11-28T01:33:15.696539+00:00",
+        "finished_at_utc": "2026-11-28T02:45:09.429552+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-warm-thinking-on-150/gemma4-e2b-it-qat-warm-thinking-on-150.jsonl",
+      "source_run_sha256": "2848b6220cbd6337e1fcc51bc4f592c0ee6abbd32b4f22a12318eae1437c1e0e",
+      "source_summary_sha256": "90a9ee971d05649724f9b875e92b8fb17253fe8306f9dafa2ef530d4ee633f0f",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "gemma4:e2b-it-qat",
+        "started_at_utc": "2026-11-28T12:36:42.732264+00:00",
+        "finished_at_utc": "2026-11-28T12:38:21.334786+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-warm-thinking-on-150/qwen3.5-2b-warm-thinking-on-150-all.jsonl",
+      "source_run_sha256": "6dcc7788033fa6065da66180e25ac17f5ab14adcfae95f6db8ea484379d40f14",
+      "source_summary_sha256": "9850d0d7df6be60ae7d73d4b4785e4c3c168a7269a542142394bbf0dd43d3f4b",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:2b",
+        "started_at_utc": "2026-11-28T11:28:29.578289+00:00",
+        "finished_at_utc": "2026-11-28T12:12:39Z"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-warm-thinking-on-150/qwen3.5-2b-warm-thinking-on-150.jsonl",
+      "source_run_sha256": "a7db17992d616e1f42f3029d26521897d421c7b8c054707ccfb792578eb5e759",
+      "source_summary_sha256": "af88c1ccc01eeabfc851ce05c69ccdefca0e59b15c50655484f3bd567d04b932",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:2b",
+        "started_at_utc": "2026-11-28T11:27:06.562775+00:00",
+        "finished_at_utc": "2026-11-28T11:27:36.604136+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-warm-thinking-on-150/qwen3.5-4b-warm-thinking-on-150.jsonl",
+      "source_run_sha256": "d7ff0cc40d9b9525ebe9f04f0cb8e6bc93c2f9ec25a8c66accb868cc788600bc",
+      "source_summary_sha256": "08243f9104912929b5f41f4fe15d39473511d579a3509ec4c4e24bc5ae2c8881",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:4b",
+        "started_at_utc": "2026-11-28T12:14:26.142566+00:00",
+        "finished_at_utc": "2026-11-28T12:25:27.456554+00:00"
+      }
+    },
+    {
+      "source_run_file": "benchmark-runs-warm-thinking-on-150/qwen3.5-9b-warm-thinking-on-150.jsonl",
+      "source_run_sha256": "7d3a86e79c673ab4b76eb137931cf0f58b9bbc92ba62eb6c46b7b882e95e6583",
+      "source_summary_sha256": "f9087e2b8f6bdd6be7c38efca31e120aa3cc8fb6ffef53772d00bcc457d3d24b",
+      "source_run_metadata": {
+        "backend": "ollama",
+        "requested_model": "qwen3.5:9b",
+        "started_at_utc": "2026-11-28T12:25:35.290765+00:00",
+        "finished_at_utc": "2026-11-28T12:36:36.909829+00:00"
+      }
+    }
+  ],
+  "expected_suggestions": 12763,
+  "skipped_source_records_without_suggestions": 890,
+  "attempted_suggestions": 12763,
+  "remaining_suggestions": 0,
+  "execution_status_counts": {
+    "ok": 4791,
+    "nonzero_exit": 7961,
+    "timeout": 11
+  },
+  "results_file": "remote-results-clean.jsonl",
+  "environment_file": "remote-results-clean.jsonl.environment.json",
+  "attempts_file": "remote-results-clean.jsonl.attempts.jsonl",
+  "delivery": "worker leases; controller acknowledges after result fsync; retries may re-execute an in-flight command",
+  "storage_policy": "append-only controller journal on a separate persistent filesystem",
+  "registered_workers": [
+    "worker-01"
+  ],
+  "finished_at_utc": "2026-11-28T14:19:12.624588+00:00"
+}

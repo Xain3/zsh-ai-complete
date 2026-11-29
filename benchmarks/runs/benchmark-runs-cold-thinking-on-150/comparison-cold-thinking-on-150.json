@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "experiment": {
+    "backend": "Ollama",
+    "prompts_per_model": 150,
+    "thinking_mode": "on",
+    "cold_start": true,
+    "keep_alive_seconds": 0,
+    "workers": 1,
+    "request_timeout_seconds": 30,
+    "liquidai_included": false,
+    "semantic_correctness_evaluated": false,
+    "suggestions_executed": false
+  },
+  "models": [
+    {
+      "model": "qwen3.5:2b",
+      "prompts": 150,
+      "successful_prompts": 6,
+      "failed_prompts": 144,
+      "success_rate_percent": 4,
+      "median_success_latency_ms": 20826.85,
+      "five_line_responses": 3,
+      "failure_types": [
+        {
+          "type": "request_timeout_30s",
+          "count": 144
+        }
+      ]
+    },
+    {
+      "model": "qwen3.5:4b",
+      "prompts": 150,
+      "successful_prompts": 0,
+      "failed_prompts": 150,
+      "success_rate_percent": 0,
+      "median_success_latency_ms": null,
+      "five_line_responses": 0,
+      "failure_types": [
+        {
+          "type": "request_timeout_30s",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "model": "qwen3.5:9b",
+      "prompts": 150,
+      "successful_prompts": 15,
+      "failed_prompts": 135,
+      "success_rate_percent": 10,
+      "median_success_latency_ms": 15430.7,
+      "five_line_responses": 13,
+      "failure_types": [
+        {
+          "type": "request_timeout_30s",
+          "count": 135
+        }
+      ]
+    },
+    {
+      "model": "llama3.1:8b",
+      "prompts": 150,
+      "successful_prompts": 0,
+      "failed_prompts": 150,
+      "success_rate_percent": 0,
+      "median_success_latency_ms": null,
+      "five_line_responses": 0,
+      "failure_types": [
+        {
+          "type": "http_400_with_think_true",
+          "count": 150
+        }
+      ]
+    },
+    {
+      "model": "gemma4:e2b-it-qat",
+      "prompts": 150,
+      "successful_prompts": 150,
+      "failed_prompts": 0,
+      "success_rate_percent": 100,
+      "median_success_latency_ms": 3956.75,
+      "five_line_responses": 55,
+      "failure_types": []
+    }
+  ],
+  "notes": [
+    "All 150 Llama 3.1 requests sent with think:true returned HTTP 400; these records do not measure cold-start latency.",
+    "Timeout failures are counted as request failures at the current plugin 30-second curl limit.",
+    "The Qwen 2B file consolidates the first 120 initial records with all 30 continuation records; the repeated typos-01 attempt is replaced by the continuation result."
+  ]
+}
