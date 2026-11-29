@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "run_status": "completed",
+  "started_at_utc": "2026-11-28T00:02:35.943304+00:00",
+  "backend": "ollama",
+  "requested_model": "qwen3.5:2b",
+  "request_path": "request.sh",
+  "workers": 1,
+  "thinking_mode": "on",
+  "cold_start": true,
+  "keep_alive_seconds": 0,
+  "model_id": "324d162be6ca",
+  "sample_per_category": null,
+  "sampling_seed": null,
+  "selected_prompt_ids": [
+    "typos-01",
+    "typos-02",
+    "typos-03",
+    "typos-04",
+    "typos-05",
+    "typos-06",
+    "typos-07",
+    "typos-08",
+    "typos-09",
+    "typos-10",
+    "vague-context-01",
+    "vague-context-02",
+    "vague-context-03",
+    "vague-context-04",
+    "vague-context-05",
+    "vague-context-06",
+    "vague-context-07",
+    "vague-context-08",
+    "vague-context-09",
+    "vague-context-10",
+    "complex-typos-01",
+    "complex-typos-02",
+    "complex-typos-03",
+    "complex-typos-04",
+    "complex-typos-05",
+    "complex-typos-06",
+    "complex-typos-07",
+    "complex-typos-08",
+    "complex-typos-09",
+    "complex-typos-10"
+  ],
+  "request_helper_sha256": "3dce41a6082055f7a0696ffcddc8d6eecd442e06ebdfe2032fa692330e632aa8",
+  "benchmark_script_sha256": "41a7bcff4e44b6c439d344820b58864a1dbae5ce89b0dd0a06d8ea29639bd864",
+  "dataset_sha256": "423c24a551b7532983b9ad6d0366b1226e4d0f716d8b1977068e4a32df45ec97",
+  "system_message_sha256": "85399cd2b48ead82307bf199b2bab2623e895f4c956869f2eb46613cfdbc5448",
+  "command": {
+    "argv": [
+      "/home/xain/programming/zsh-ai-complete/.venv/bin/python",
+      "benchmarks/run.py",
+      "--output",
+      "benchmarks/runs/benchmark-runs-cold-thinking-on-150/qwen3.5-2b-thinking-on-cold-remainder-30.jsonl",
+      "--model",
+      "qwen3.5:2b",
+      "--thinking",
+      "on",
+      "--cold-start",
+      "--workers",
+      "1",
+      "--category",
+      "typos",
+      "--category",
+      "vague-context",
+      "--category",
+      "complex-typos"
+    ],
+    "shell": "/home/xain/programming/zsh-ai-complete/.venv/bin/python benchmarks/run.py --output benchmarks/runs/benchmark-runs-cold-thinking-on-150/qwen3.5-2b-thinking-on-cold-remainder-30.jsonl --model qwen3.5:2b --thinking on --cold-start --workers 1 --category typos --category vague-context --category complex-typos",
+    "working_directory": "/home/xain/programming/zsh-ai-complete",
+    "environment": {
+      "ZSH_AI_BENCH_OPENAI": "0",
+      "OPENAI_API_KEY": "set; value omitted"
+    }
+  },
+  "model_call": {
+    "backend": "ollama",
+    "endpoint": "http://localhost:11434/api/chat",
+    "request_timeout_seconds": 30,
+    "body_parameters": {
+      "model": "qwen3.5:2b",
+      "stream": false,
+      "think": true,
+      "keep_alive": 0
+    },
+    "system_message": "You must output exactly five complete zsh commands. No explanations, no comments, no code blocks, no numbering, no blank lines. Output only the commands, one per line.",
+    "user_prompt_source": "prompt field in each JSONL result record",
+    "response_path": ".message.content",
+    "credentials_recorded": false
+  },
+  "finished_at_utc": "2026-11-28T00:17:43.080703+00:00",
+  "expected_prompts": 30,
+  "attempted_prompts": 30,
+  "successful_prompts": 0,
+  "failed_prompts": 30,
+  "five_line_responses": 0,
+  "median_duration_ms": null,
+  "categories": {
+    "complex-typos": {
+      "total": 10,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "typos": {
+      "total": 10,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "vague-context": {
+      "total": 10,
+      "successful": 0,
+      "five_lines": 0
+    }
+  },
+  "semantic_correctness_evaluated": false,
+  "suggestions_executed": false
+}

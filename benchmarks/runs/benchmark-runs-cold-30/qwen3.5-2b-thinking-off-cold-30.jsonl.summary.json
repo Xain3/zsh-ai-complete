@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-27T22:31:55.659122+00:00",
+  "finished_at_utc": "2026-11-27T22:35:54.017422+00:00",
+  "backend": "ollama",
+  "requested_model": "qwen3.5:2b",
+  "request_path": "request.sh",
+  "workers": 1,
+  "thinking_mode": "off",
+  "cold_start": true,
+  "keep_alive_seconds": 0,
+  "model_id": "324d162be6ca",
+  "sample_per_category": 2,
+  "sampling_seed": 20261127,
+  "selected_prompt_ids": [
+    "files-01",
+    "files-05",
+    "text-05",
+    "text-09",
+    "git-03",
+    "git-10",
+    "processes-05",
+    "processes-07",
+    "archives-04",
+    "archives-05",
+    "network-02",
+    "network-03",
+    "shell-01",
+    "shell-08",
+    "data-03",
+    "data-04",
+    "containers-01",
+    "containers-08",
+    "permissions-01",
+    "permissions-03",
+    "vague-01",
+    "vague-08",
+    "malformed-09",
+    "malformed-10",
+    "typos-05",
+    "typos-08",
+    "vague-context-01",
+    "vague-context-09",
+    "complex-typos-01",
+    "complex-typos-08"
+  ],
+  "request_helper_sha256": "3dce41a6082055f7a0696ffcddc8d6eecd442e06ebdfe2032fa692330e632aa8",
+  "benchmark_script_sha256": "1128d4b47a80fb4794399f80ef93c9d836c79a4b54e6e6c2c64ffb2996721d8c",
+  "dataset_sha256": "423c24a551b7532983b9ad6d0366b1226e4d0f716d8b1977068e4a32df45ec97",
+  "system_message_sha256": "85399cd2b48ead82307bf199b2bab2623e895f4c956869f2eb46613cfdbc5448",
+  "expected_prompts": 30,
+  "attempted_prompts": 30,
+  "successful_prompts": 27,
+  "failed_prompts": 3,
+  "five_line_responses": 11,
+  "median_duration_ms": 4767.0,
+  "categories": {
+    "archives": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "complex-typos": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "containers": {
+      "total": 2,
+      "successful": 1,
+      "five_lines": 0
+    },
+    "data": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "files": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 2
+    },
+    "git": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "malformed": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "network": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "permissions": {
+      "total": 2,
+      "successful": 1,
+      "five_lines": 1
+    },
+    "processes": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "shell": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "text": {
+      "total": 2,
+      "successful": 1,
+      "five_lines": 1
+    },
+    "typos": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "vague": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "vague-context": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 2
+    }
+  },
+  "semantic_correctness_evaluated": false,
+  "suggestions_executed": false
+}

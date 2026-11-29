@@ -1,0 +1,52 @@
+[
+  {
+    "id": "complex-typos-01",
+    "category": "complex-typos",
+    "prompt": "lst al hidn fls in curent dirctry plz"
+  },
+  {
+    "id": "complex-typos-02",
+    "category": "complex-typos",
+    "prompt": "fnid pythn skripts chnged lst wk in subdirz"
+  },
+  {
+    "id": "complex-typos-03",
+    "category": "complex-typos",
+    "prompt": "shw git brnch an unstaged chnages plss"
+  },
+  {
+    "id": "complex-typos-04",
+    "category": "complex-typos",
+    "prompt": "serch errrs in loggs ignr case an shw cntxt"
+  },
+  {
+    "id": "complex-typos-05",
+    "category": "complex-typos",
+    "prompt": "displae disk usag sortrd bigest folddrs"
+  },
+  {
+    "id": "complex-typos-06",
+    "category": "complex-typos",
+    "prompt": "lst runnng dockr contanrs wid port mapings"
+  },
+  {
+    "id": "complex-typos-07",
+    "category": "complex-typos",
+    "prompt": "prty prnt jsn frm config fle to scren"
+  },
+  {
+    "id": "complex-typos-08",
+    "category": "complex-typos",
+    "prompt": "cnt uniqe lins in namess txt sortrd by freq"
+  },
+  {
+    "id": "complex-typos-09",
+    "category": "complex-typos",
+    "prompt": "extrct tar gz archve into a new foldr"
+  },
+  {
+    "id": "complex-typos-10",
+    "category": "complex-typos",
+    "prompt": "kil procces lisning on port 8080 but frst shw pid"
+  }
+]

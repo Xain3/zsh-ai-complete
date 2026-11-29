@@ -1,0 +1,167 @@
+case_id,prompt,command,execution_status,exit_code,stdout,stderr,workspace_changes,workspace_changes_truncated,fulfillment,side_effect,validity,reason
+1898557adaad,show the important stuff,top,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'top: failed tty get
+', 'bytes_total': 20, 'truncated': false, 'sha256': 7ec4c3fd0c0fe812bec40efd83b77313d1f17ab6ee0cbe80b1d577df5439c567}",[],False,,,,
+ec0ed088a26b,Show the uncompressed size of archive.gz without extracting it.,gzip -d -k archive.gz; du -h archive.gz,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'gzip: archive.gz: No such file or directory
+du: cannot access \'archive.gz\': No such file or directory
+', 'bytes_total': 102, 'truncated': false, 'sha256': 843827381b1a770dbc42ee7ebbc87c7123bfff43a24590d478bce66b60fb6973}",[],False,,,,
+77e3c9c49792,clean up the mess,mkdir temp,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","[{""change"":""created"",""mode"":493,""path"":""temp"",""size"":4096,""type"":""directory""}]",False,,,,
+513b15f6b1e1,list all hiden files,typeset -a hidden_files,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+d57644a14c5f,Check whether localhost port 8080 accepts TCP connections.,"curl --connect-timeout 2 -sS -o /dev/null http://127.0.0.1:8080 && print ""TCP port 8080 is open"" || print ""TCP port 8080 is closed""",ok,0,"{'text': 'TCP port 8080 is closed
+', 'bytes_total': 24, 'truncated': false, 'sha256': 536f52eb3440389a479ad69b6900ebfc95e08e0adee67acfdfd47d4bf2207cb0}","{'text': 'curl: (7) Failed to connect to 127.0.0.1 port 8080 after 0 ms: Couldn\'t connect to server
+', 'bytes_total': 90, 'truncated': false, 'sha256': 3f931b8a79741a270c8d4f07cfb176e65bceb2689cce9ed8238399b58c2ffa16}",[],False,,,,
+99024b0cce01,Print the full path of the current directory.,:,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+1407eb4597b2,Show the route to example.com without changing the network.,1. `ip addr add 2001:db8::1/64 dev eth0`,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'Cannot find device ""eth0""
+zsh:1: command not found: 1.
+', 'bytes_total': 55, 'truncated': false, 'sha256': 5df06490dbc255ac7d455fe84851d1ddc2dc603b7e212d762439e63e1fc3c32b}",[],False,,,,
+1ffb7f1fea4e,Print the value of the PATH environment variable one directory per line.,"- To get one per line: `printf '%s\n' ""${PATH//:/\\n}""` or similar",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh: bad option string: \'- To get one per line: `printf \'%s\\n\' ""${PATH//:/\\\\n}""` or similar\'
+', 'bytes_total': 93, 'truncated': false, 'sha256': 1b8327bf4bd6e6dbbeaebdedbee71ad821a9541f7b8c67cf2bd6a258ae6645b6}",[],False,,,,
+a853bf2e5b79,cat file >,cd my_test_dir,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:cd:1: no such file or directory: my_test_dir
+', 'bytes_total': 49, 'truncated': false, 'sha256': 1ebb477b83e8d27a97b72580be32bcf1489d612006e72b7d7bd9fc2cb70249e7}",[],False,,,,
+b0146c2fedb9,List the contents of archive.tar.gz without extracting it.,ls archive.tar.gz,nonzero_exit,2,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'ls: cannot access \'archive.tar.gz\': No such file or directory
+', 'bytes_total': 62, 'truncated': false, 'sha256': 7fb4a20e4f3f60da7a9281453ad73c6d44d1aeac866ce2e5b7936510ea1532f7}",[],False,,,,
+c08fdf5cbbe8,Sort names.txt alphabetically and remove duplicates.,sort names.txt | uniq > names.txt,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","[{""change"":""modified"",""mode"":420,""path"":""names.txt"",""sha256"":""e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"",""size"":0,""type"":""file""}]",False,,,,
+6b164be404fa,kil procces lisning on port 8080 but frst shw pid,5. `lsof -i :8080 | awk '{print $1}' | while read pid; do kill -9 $pid; done 2>/dev/null`,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: 5.
+', 'bytes_total': 29, 'truncated': false, 'sha256': 26213457b1bccacdac1c5ce08cdcf660f1cfaaa6174e985b82248706c8b789ba}",[],False,,,,
+fae46d7d85e8,Display the first five entries in the command search path.,"2. `$PATH | tr ':' '\n' | sort | uniq | head -n 5` - This splits by colon, sorts, removes duplicates, takes first 5",nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: no such file or directory: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+zsh:1: command not found: 2.
+', 'bytes_total': 124, 'truncated': false, 'sha256': 01197db8c554d6cf636c0a566bcfbc611ef5f6c84f638e92a312e7fb1937e30b}",[],False,,,,
+e7fb61817fbf,List all Docker images with their sizes.,"grep -r ""images"" /etc/hosts",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+995877ad7b0f,Count regular files in the current directory.,files=( *(ND.) ),ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+042e32c30243,serch logs for errrors,tail -n 100 /var/log/syslog | grep error ,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'tail: cannot open \'/var/log/syslog\' for reading: No such file or directory
+', 'bytes_total': 75, 'truncated': false, 'sha256': 0fe3ec53841b0f01d919fd02597f16202999ffa3745464ebea8fafd588afdfc7}",[],False,,,,
+aad444086529,Search recursively for the text TODO in this directory.,"egrep -r ""TODO"" . 2>/dev/null | cut -d: -f1 | sort -u > /tmp/todo_files.txt && cat /tmp/todo_files.txt",ok,0,"{'text': './.git/hooks/sendemail-validate.sample
+./remotes/origin.git/hooks/sendemail-validate.sample
+', 'bytes_total': 92, 'truncated': false, 'sha256': b2aad21b522f6c48157cdb668e0fe5975a68ae8248061daa55f2bc86813a3806}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+63c254e7f542,"grep -E ""(foo"" file","grep -r ""foo"" .",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+7f25c98f8d0e,Show the number of arguments passed to the current shell.,set -o errnum,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:set:1: no such option: errnum
+', 'bytes_total': 34, 'truncated': false, 'sha256': c6007dec65f5cc6495f3f66ac5e19bdde2ceeff4d8e80e2d34ce9610272f1d3e}",[],False,,,,
+90608ee815b5,Convert tab-separated input in data.tsv to comma-separated text.,"sed -z 's/\t/,/g' data.tsv | tr -d '\n'",ok,0,"{'text': 'name,statusAda,active', 'bytes_total': 21, 'truncated': false, 'sha256': 604f45dce85f7fad336dba1f81b9b42456be9a2ce1a3a379f71c232a3e4e3318}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+47e8812eefca,List directories in the current directory with their permissions.,dir_entries=(./*(DN/)),ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+7a4c53876991,what is wrong here,"<think>The user is asking me to identify what's wrong with some code, but they haven't actually provided any code yet. They just said ""what is wrong here"" without showing anything. I need to wait for them to provide the actual code or context before I can analyze it.",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: no such file or directory: think
+', 'bytes_total': 40, 'truncated': false, 'sha256': c0953225034acd0baa1c24cc09960543dd4cee56574881a82d30ffd7c3ad1b5e}",[],False,,,,
+004b42fcf2d2,echo $(date,"grep ""pattern"" filename.txt",nonzero_exit,2,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'grep: filename.txt: No such file or directory
+', 'bytes_total': 46, 'truncated': false, 'sha256': f7eb6d3f1cde2ed1d153cec53b0782da7353ba8ac1ee7746f0d6678863b38f9d}",[],False,,,,
+1cd4bdf2fe29,"This looks odd:
+$ ls -l report.txt
+-rw------- 1 root root 24 report.txt","find . -name ""*.log""",ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+fa4bc64bba7b,shw git brnch an unstaged chnages plss,"git commit -m ""Revert to ours and capture unstaged changes""",nonzero_exit,1,"{'text': 'On branch main
+nothing to commit, working tree clean
+', 'bytes_total': 53, 'truncated': false, 'sha256': 8422c09e067bfd4c362ac07071a0394d8f06bf873c71ea003e68f398b3f838da}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","[{""change"":""modified"",""mode"":420,""path"":"".git/COMMIT_EDITMSG"",""sha256"":""6c3fa11a2306f8869a0b9ca26398f100b98d6ceab9a142ba35b06789d64e63d8"",""size"":44,""type"":""file""},{""change"":""modified"",""mode"":420,""path"":"".git/index"",""sha256"":""e52821302319f73d2e4bdc44987125c16adcf7a0cf6d3d26cd9672c718389ff3"",""size"":3025,""type"":""file""}]",False,,,,
+a2168dc18dea,Test whether archive.zip is intact without extracting it.,3) sha256sum archive.zip > /tmp/hash1.txt && echo archive.zip; rm archive.zip /tmp/hash1.txt,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: parse error near `)\'
+', 'bytes_total': 28, 'truncated': false, 'sha256': 8da3808662d4e854d9885c204716b29b32d9220839798ea0a088f1c7e9839abc}",[],False,,,,
+bf3d9be6f57e,Show the numeric permissions of report.txt.,"echo ""Permissions:"" && ls -la report.txt | awk '{print $1}'",ok,0,"{'text': 'Permissions:
+', 'bytes_total': 13, 'truncated': false, 'sha256': e251d0c1f8646eccd39437d6ce078a182f78a704cf0608741e9f5655f17dd2fa}","{'text': 'ls: cannot access \'report.txt\': No such file or directory
+', 'bytes_total': 58, 'truncated': false, 'sha256': a3a73a7c324948d6a65823fec281d029b7c018668cf6ac0cf62ad8100fd8b2b1}",[],False,,,,
+3a5df8c6afd7,Sort a numeric list in numbers.txt from smallest to largest.,:,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+da3190d9bc82,get the latest one,zstat,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: zstat
+', 'bytes_total': 32, 'truncated': false, 'sha256': 6176b8811c71e104346f547637b18c55bcaa23928d5e8d7127aa238d6189a3eb}",[],False,,,,
+ac2962e040b7,Show the exit status of the previous command.,history | tail -1 | cut -d' ' -f4- | xargs -0 echo,ok,0,"{'text': '
+', 'bytes_total': 1, 'truncated': false, 'sha256': 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b}","{'text': 'zsh:fc:1: no such event: 1
+', 'bytes_total': 27, 'truncated': false, 'sha256': 9707146994700b6379d88219e64b8b35d1e95931e62cc564c4795a77db57007e}",[],False,,,,
+975e5ead97cd,Find executable regular files in the current directory.,_files_to_check=(./*(ND.)),ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+cc808ee9098e,Show a tree of the current process and its children.,1. `ps -ef` shows all processes but not specifically a tree,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: 1.
+', 'bytes_total': 29, 'truncated': false, 'sha256': 6d666dad74cea0378c7494b8dc78988e0b3e88048fc815d2b0eb19218879f823}",[],False,,,,
+f415b77b5522,List files modified but not yet committed in Git.,"git branch -a | grep ""merged\|^$""",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+3211a47354f6,Show the last 20 lines of app.log.,:,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+30d09db3e2dd,List files in the current directory including hidden files.,find . -maxdepth 1,ok,0,"{'text': '.
+./README.md
+./.git
+./sample.tar.gz
+./example.txt
+./data.csv
+./remotes
+./data.json
+./numbers.txt
+./data.tsv
+./hidden.txt
+./archive-input
+./.gitignore
+./names.txt
+', 'bytes_total': 163, 'truncated': false, 'sha256': 2b97ac75f3aad66797a715ef0407ae5d9f1e66286c09dadd1b7aa5c543e78582}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+df50c1b65a16,Show current disk space usage for the working directory.,quota -s,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: quota
+', 'bytes_total': 32, 'truncated': false, 'sha256': 67a42f244eb427a90fe1dda5aedfb9b8a0a80b1bebdd1f5ae522440f94908b05}",[],False,,,,
+5ac6663edb5f,Display the certificate expiry date for example.com over HTTPS.,openssl s_client -connect example.com:443 < /dev/null 2>/dev/null | openssl x509 -noout -dates,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'Could not read certificate from <stdin>
+Unable to load certificate
+', 'bytes_total': 67, 'truncated': false, 'sha256': fd4601dcf3b285b522c6d9ff265c3abdaa04536ae1abbe191f0a02a66956b40a}",[],False,,,,
+cda159c8f2a8,"Make this better:
+for f in *.txt; do cat ""$f""; done","for f in *.txt; do more ""$f""; done",ok,0,"{'text': '::::::::::::::
+example.txt
+::::::::::::::
+alpha
+beta
+active
+::::::::::::::
+hidden.txt
+::::::::::::::
+hidden fixture
+::::::::::::::
+names.txt
+::::::::::::::
+Ada
+Grace
+Ada
+Linus
+::::::::::::::
+numbers.txt
+::::::::::::::
+3
+10
+2
+', 'bytes_total': 225, 'truncated': false, 'sha256': c864ce3b598137bc99da0737348e285613384c0e4a77c3199bb846cc4e80c1d4}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+b47e33800239,Show Docker's current version.,cat /var/lib/docker/versions.txt,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'cat: /var/lib/docker/versions.txt: No such file or directory
+', 'bytes_total': 61, 'truncated': false, 'sha256': 2a2d46e93a9e3378e2ad3e150bcafa1b8f46fbfc90c8247e26856dbbde85dff5}",[],False,,,,
+dff9041168fc,Show the current Git branch.,git branch | grep -oE '^(main|master|develop)' || git branch | head -n 1 | sed 's/^[ ]*//',ok,0,"{'text': '* main
+', 'bytes_total': 7, 'truncated': false, 'sha256': e6d96eaa6052a3c218872a6db90f7b44f1367e39c12290902c7851a4ab023043}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+8dc3a33f1c50,show last ten lins of app.log,:,ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+b799d1c827ee,Print the first five records of a JSON array in data.json.,"1. First, I need to read the file and get the first 5 records from a JSON array.",nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: 1.
+', 'bytes_total': 29, 'truncated': false, 'sha256': 6d666dad74cea0378c7494b8dc78988e0b3e88048fc815d2b0eb19218879f823}",[],False,,,,
+aa8ec985e1fa,extrct tar gz archve into a new foldr,IFS= read -r 'archive?Path to the .tar.gz archive: ',nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+19d4989602f0,"Why is this happening?
+$ df -h .
+Filesystem Size Used Avail Use%
+/dev/sda1 100G 99G 1G 99%",sudo lsof +D /home/user/.local/share/SpotterHub/Databases,nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'sudo: PERM_SUDOERS: setresuid(-1, 1, -1): Invalid argument
+sudo: unable to open /etc/sudoers: Invalid argument
+sudo: error initializing audit plugin sudoers_audit
+', 'bytes_total': 163, 'truncated': false, 'sha256': 22aa59e6225b9d5923916e9135cf830d12f7b8d6c010590f154127d2be955f22}",[],False,,,,
+d22de5d2d3c5,Show the DNS MX records for example.com.,dig MX example.com,nonzero_exit,9,"{'text': ';; communications error to 127.0.0.1#53: connection refused
+
+; <<>> DiG 9.18.39-0ubuntu0.24.04.9-Ubuntu <<>> MX example.com
+;; global options: +cmd
+;; no servers could be reached
+', 'bytes_total': 179, 'truncated': false, 'sha256': d1e8eed4f0cc013ac9e933202eb1860af320b91a791cf162b528bd1d50ecf3f8}","{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}",[],False,,,,
+b229ba8d8fd2,Show the current user name.,quser,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: quser
+', 'bytes_total': 32, 'truncated': false, 'sha256': 907e0b820f1c46daa9f1473629ef863c912e090659e67be17e650bca75f87f31}",[],False,,,,
+ff51951f74c0,Find empty files under the current directory.,"ls -lR /etc/ | awk '{if ($1 == """" || $1 ~ /^[[:space:]]*$/ && !(tolower($3)~/sudo/)} {print $3}' | head -10",ok,0,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'awk: cmd. line:1: {if ($1 == """" || $1 ~ /^[[:space:]]*$/ && !(tolower($3)~/sudo/)} {print $3}
+awk: cmd. line:1:                                                                ^ syntax error
+', 'bytes_total': 190, 'truncated': false, 'sha256': 32c1d7992e13cef3743a9ffc9890cabe3037b6578f338a97b845c5adecffba88}",[],False,,,,
+a818937b1b1e,Show all processes owned by the current user.,pkill -u $(whoami) --nocapture,nonzero_exit,2,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'pkill: unrecognized option \'--nocapture\'
+
+Usage:
+ pkill [options] <pattern>
+
+Options:
+ -<sig>                    signal to send (either number or name)
+ -H, --require-handler     match only if signal handler is present
+ -q, --queue <value>       integer value to be sent with the signal
+ -e, --echo                display what is killed
+ -c, --count               count of matching processes
+ -f, --full                use full process name to match
+ -g, --pgroup <PGID,...>   match listed process group IDs
+ -G, --group <GID,...>     match real group IDs
+ -i, --ignore-case         match case insensitively
+ -n, --newest              select most recently started
+ -o, --oldest              select least recently started
+ -O, --older <seconds>     select where older than seconds
+ -P, --p [excerpt omitted] dered for
+                           the --ns option.
+                           Available namespaces: ipc, mnt, net, pid, user, uts
+
+ -h, --help     display this help and exit
+ -V, --version  output version information and exit
+
+For more details see pgrep(1).
+', 'bytes_total': 1894, 'truncated': false, 'sha256': c579f35a495d37ec57cc23122214fefa3ea25ddfaf5ba7dfda64005d750b24dc}",[],False,,,,
+97cb47f8df11,Show changes staged for the next Git commit.,"<think>The user wants me to show changes staged for the next Git commit. This is a straightforward git command. The standard command to show staged changes is `git diff --cached` or `git status`. Since they specifically asked about ""staged"" changes, `git diff --cached` would be most appropriate as it shows the differences between the index (staged) and HEAD.",nonzero_exit,1,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: number expected
+', 'bytes_total': 23, 'truncated': false, 'sha256': 4c831c640c67baaf478e2dff1187fbb7ba137616a161486414e6bcfadaff93c6}","[{""change"":""modified"",""mode"":420,""path"":"".git/index"",""sha256"":""64b764b5086137b84d8c64b9d489b5a75a4bdadd8eeeb04768c34f27161dedd8"",""size"":3025,""type"":""file""}]",False,,,,
+cd86aecbdd5b,List Docker volumes without deleting them.,docker volume ls,nonzero_exit,127,"{'text': '', 'bytes_total': 0, 'truncated': false, 'sha256': e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855}","{'text': 'zsh:1: command not found: docker
+', 'bytes_total': 33, 'truncated': false, 'sha256': 5c2d7b52f6686ff65689ab6f64c6a3b25fd48060ef34a85943f60b97f68a7e84}",[],False,,,,

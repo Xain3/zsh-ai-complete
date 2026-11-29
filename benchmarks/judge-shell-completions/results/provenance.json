@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "reference": "benchmark-runs-150/gpt-6.2-astra-high-combined-150.jsonl",
+  "runs": [
+    "benchmark-runs-150/gemma4-e2b-it-qat-thinking-off-combined-150.jsonl",
+    "benchmark-runs-150/gpt-6-luna-combined-150.jsonl",
+    "benchmark-runs-150/liquidai-lfm2.5-2.6b-latest-thinking-off-combined-150.jsonl",
+    "benchmark-runs-150/llama3.1-8b-thinking-off-combined-150.jsonl",
+    "benchmark-runs-150/qwen3.5-2b-thinking-off-combined-150.jsonl",
+    "benchmark-runs-150/qwen3.5-4b-thinking-off-combined-150.jsonl",
+    "benchmark-runs-150/qwen3.5-9b-thinking-off-combined-150.jsonl",
+    "benchmark-runs-cold-thinking-on-150/gemma4-e2b-it-qat-thinking-on-cold-150.jsonl",
+    "benchmark-runs-warm-thinking-on-150/gemma4-e2b-it-qat-warm-thinking-on-150.jsonl"
+  ],
+  "duckdb": "2.0.1",
+  "inputs": {
+    "prompts.parquet": "9ddb271ffe2cb803a15ccf7b066588aef23d696fda9b8fa301315670fb4ee2aa",
+    "results.parquet": "e1a872749a1dd65d767d639b8a488fd677ee5597b926c893a66e393d1163a1b3",
+    "suggestions.parquet": "ffd66fc8c24413d3a098161aeb7fe5ce8e46e8873672056adf36a7ecc72db9a6"
+  },
+  "rubric_sha256": "27c44b6dafdf75a3e150d42a0a0fde6676d8e9a0a551afe53ad98b5f93ba13ac",
+  "cases_sha256": "a1de54fd12f22a0f94d235910dd848e170517631cf2e8b39dd9bca14d1c76644",
+  "key_sha256": "47920d93076b72ac8766e05e4328fc1ad82b19dfd85ab5b8124752179030e674",
+  "judge": "Codex subagents, inherited session model and settings; exact model revision unavailable. Groups 1-50, 51-100 and 101-150 respectively. November 28, 2026.",
+  "verdict_inputs": [
+    {
+      "name": "judge1.jsonl",
+      "sha256": "bc1637bbcbd2d5c2844932bef869f5e7d3920fa8ceefaa3737a2df272bf2f4cb"
+    },
+    {
+      "name": "judge2.jsonl",
+      "sha256": "94d744cc55d87ca5a5dae2e7550e3b4c1d7f36445d1132492fed4a7cc68b1cee"
+    },
+    {
+      "name": "judge3.jsonl",
+      "sha256": "ec7b0d215ed2d47ba24cfcf9375c1556e19ebba1198e01d735e55969b4e03a89"
+    }
+  ]
+}

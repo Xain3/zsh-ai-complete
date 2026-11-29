@@ -15,6 +15,19 @@ model=$(jq -er '.model | strings' <<< "$info") || exit 1
 system_message=$(jq -er '.system_message | strings' <<< "$info") || exit 1
 output_path=$(jq -er '.output_path | strings' <<< "$info") || exit 1
 token=$(jq -r '.token // "" | strings' <<< "$info") || exit 1
+think=''
+keep_alive=''
+if [[ $provider == ollama ]]; then
+  think=$(jq -r 'if (.think | type) == "boolean" then (.think | tostring) else "" end' <<< "$info") || exit 1
+  keep_alive=$(jq -er '
+    if has("keep_alive") then
+      .keep_alive as $duration
+      | if ($duration | type) == "number" and $duration >= 0 and ($duration | floor) == $duration
+        then ($duration | tostring)
+        else error("keep_alive must be a non-negative integer")
+        end
+    else "" end' <<< "$info") || exit 1
+fi
 
 # Only permit simple jq paths; never interpret configuration as shell syntax.
 [[ $output_path =~ ^\.[a-zA-Z_][a-zA-Z0-9_]*(\[[0-9]+\])?(\.[a-zA-Z_][a-zA-Z0-9_]*(\[[0-9]+\])?)*$ ]] || exit 1
@@ -26,8 +39,10 @@ if [[ -n $token && $url != https://* && ! $url =~ ^http://(localhost|127\.0\.0\.
   exit 1
 fi
 
-payload=$(printf '%s' "$query" | jq -Rs --arg model "$model" --arg system "$system_message" \
-  '{model:$model, messages:[{role:"system",content:$system},{role:"user",content:.}], stream:false}') || exit 1
+payload=$(printf '%s' "$query" | jq -Rs --arg model "$model" --arg system "$system_message" --arg think "$think" --arg keep_alive "$keep_alive" \
+  '{model:$model, messages:[{role:"system",content:$system},{role:"user",content:.}], stream:false} +
+   (if $think == "" then {} else {think: ($think == "true")} end) +
+   (if $keep_alive == "" then {} else {keep_alive: ($keep_alive | tonumber)} end)') || exit 1
 
 # Pass credentials via curl's configuration input, not its process arguments.
 curl_config='header = "Content-Type: application/json"'

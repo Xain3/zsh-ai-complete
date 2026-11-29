@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-27T20:40:50.318831+00:00",
+  "finished_at_utc": "2026-11-27T20:41:20.386919+00:00",
+  "backend": "ollama",
+  "requested_model": "qwen3.5:4b",
+  "request_path": "request.sh",
+  "workers": 4,
+  "request_helper_sha256": "c3b3518f04eddfea42fa372f2d5485b4d2df5789dd9cf3ad649ce7ae9439b16b",
+  "benchmark_script_sha256": "b80d3859b34d26088318811824f67836ae6144079ffdd289511d45684f82e5df",
+  "dataset_sha256": "423c24a551b7532983b9ad6d0366b1226e4d0f716d8b1977068e4a32df45ec97",
+  "system_message_sha256": "85399cd2b48ead82307bf199b2bab2623e895f4c956869f2eb46613cfdbc5448",
+  "expected_prompts": 150,
+  "attempted_prompts": 1,
+  "successful_prompts": 0,
+  "failed_prompts": 1,
+  "five_line_responses": 0,
+  "median_duration_ms": null,
+  "categories": {
+    "archives": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "complex-typos": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "containers": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "data": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "files": {
+      "total": 1,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "git": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "malformed": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "network": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "permissions": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "processes": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "shell": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "text": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "typos": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "vague": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    },
+    "vague-context": {
+      "total": 0,
+      "successful": 0,
+      "five_lines": 0
+    }
+  },
+  "semantic_correctness_evaluated": false,
+  "suggestions_executed": false
+}

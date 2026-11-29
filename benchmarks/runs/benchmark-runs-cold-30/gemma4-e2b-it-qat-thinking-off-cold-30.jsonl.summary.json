@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "run_status": "completed",
+  "started_at_utc": "2026-11-27T22:43:04.528834+00:00",
+  "backend": "ollama",
+  "requested_model": "gemma4:e2b-it-qat",
+  "request_path": "request.sh",
+  "workers": 1,
+  "thinking_mode": "off",
+  "cold_start": true,
+  "keep_alive_seconds": 0,
+  "model_id": "07ea59a47401",
+  "sample_per_category": 2,
+  "sampling_seed": 20261127,
+  "selected_prompt_ids": [
+    "files-01",
+    "files-05",
+    "text-05",
+    "text-09",
+    "git-03",
+    "git-10",
+    "processes-05",
+    "processes-07",
+    "archives-04",
+    "archives-05",
+    "network-02",
+    "network-03",
+    "shell-01",
+    "shell-08",
+    "data-03",
+    "data-04",
+    "containers-01",
+    "containers-08",
+    "permissions-01",
+    "permissions-03",
+    "vague-01",
+    "vague-08",
+    "malformed-09",
+    "malformed-10",
+    "typos-05",
+    "typos-08",
+    "vague-context-01",
+    "vague-context-09",
+    "complex-typos-01",
+    "complex-typos-08"
+  ],
+  "request_helper_sha256": "3dce41a6082055f7a0696ffcddc8d6eecd442e06ebdfe2032fa692330e632aa8",
+  "benchmark_script_sha256": "5ecc10c02f29f60bb5f03c67e709059ff500871080ee7c2aeb0fcaa0da1d2248",
+  "dataset_sha256": "423c24a551b7532983b9ad6d0366b1226e4d0f716d8b1977068e4a32df45ec97",
+  "system_message_sha256": "85399cd2b48ead82307bf199b2bab2623e895f4c956869f2eb46613cfdbc5448",
+  "command": {
+    "argv": [
+      "/home/xain/programming/zsh-ai-complete/.venv/bin/python",
+      "benchmarks/run.py",
+      "--output",
+      "benchmarks/runs/benchmark-runs-cold-30/gemma4-e2b-it-qat-thinking-off-cold-30.jsonl",
+      "--model",
+      "gemma4:e2b-it-qat",
+      "--thinking",
+      "off",
+      "--workers",
+      "1",
+      "--sample-per-category",
+      "2",
+      "--seed",
+      "20261127",
+      "--cold-start"
+    ],
+    "shell": "/home/xain/programming/zsh-ai-complete/.venv/bin/python benchmarks/run.py --output benchmarks/runs/benchmark-runs-cold-30/gemma4-e2b-it-qat-thinking-off-cold-30.jsonl --model gemma4:e2b-it-qat --thinking off --workers 1 --sample-per-category 2 --seed 20261127 --cold-start",
+    "working_directory": "/home/xain/programming/zsh-ai-complete",
+    "environment": {
+      "ZSH_AI_BENCH_OPENAI": "0",
+      "OPENAI_API_KEY": "set; value omitted"
+    }
+  },
+  "model_call": {
+    "backend": "ollama",
+    "endpoint": "http://localhost:11434/api/chat",
+    "request_timeout_seconds": 30,
+    "body_parameters": {
+      "model": "gemma4:e2b-it-qat",
+      "stream": false,
+      "think": false,
+      "keep_alive": 0
+    },
+    "system_message": "You must output exactly five complete zsh commands. No explanations, no comments, no code blocks, no numbering, no blank lines. Output only the commands, one per line.",
+    "user_prompt_source": "prompt field in each JSONL result record",
+    "response_path": ".message.content",
+    "credentials_recorded": false
+  },
+  "finished_at_utc": "2026-11-27T22:45:07.868153+00:00",
+  "expected_prompts": 30,
+  "attempted_prompts": 30,
+  "successful_prompts": 30,
+  "failed_prompts": 0,
+  "five_line_responses": 9,
+  "median_duration_ms": 4062.4,
+  "categories": {
+    "archives": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "complex-typos": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "containers": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 2
+    },
+    "data": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "files": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "git": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "malformed": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "network": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "permissions": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    },
+    "processes": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "shell": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "text": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "typos": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 0
+    },
+    "vague": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 2
+    },
+    "vague-context": {
+      "total": 2,
+      "successful": 2,
+      "five_lines": 1
+    }
+  },
+  "semantic_correctness_evaluated": false,
+  "suggestions_executed": false
+}

@@ -1,0 +1,10 @@
+run,prompts,first_d0,first_d1,first_d2,first_d3,first_close_pct,first_far_pct,best5_d0,best5_d1,best5_d2,best5_d3,best5_close_pct,best5_far_pct,first_candidate_better,first_reference_better,first_tie,first_fit_uncertain,first_missing,first_ambiguous,first_uncertain_evidence,first_exit_ok,any5_exit_ok
+benchmark-runs-150/gemma4-e2b-it-qat-thinking-off-combined-150.jsonl,150,15,9,56,70,16.0,46.7,17,11,75,47,18.7,31.3,77,25,42,6,0,19,0,87,111
+benchmark-runs-150/gpt-6-luna-combined-150.jsonl,150,28,17,28,77,30.0,51.3,37,16,44,53,35.3,35.3,83,8,55,4,0,19,0,95,116
+benchmark-runs-150/liquidai-lfm2.5-2.6b-latest-thinking-off-combined-150.jsonl,150,7,1,20,122,5.3,81.3,8,1,30,111,6.0,74.0,30,77,38,2,3,2,0,41,56
+benchmark-runs-150/llama3.1-8b-thinking-off-combined-150.jsonl,150,15,7,56,72,14.7,48.0,16,9,69,56,16.7,37.3,76,34,37,3,0,10,0,84,104
+benchmark-runs-150/qwen3.5-2b-thinking-off-combined-150.jsonl,150,7,3,55,85,6.7,56.7,10,6,84,50,10.7,33.3,46,48,37,2,17,13,0,80,116
+benchmark-runs-150/qwen3.5-4b-thinking-off-combined-150.jsonl,150,14,8,67,61,14.7,40.7,16,10,97,27,17.3,18.0,61,35,50,4,0,15,1,93,127
+benchmark-runs-150/qwen3.5-9b-thinking-off-combined-150.jsonl,150,13,7,53,77,13.3,51.3,17,11,84,38,18.7,25.3,82,27,36,5,0,16,0,91,128
+benchmark-runs-cold-thinking-on-150/gemma4-e2b-it-qat-thinking-on-cold-150.jsonl,150,13,9,57,71,14.7,47.3,17,11,79,43,18.7,28.7,75,32,38,5,0,16,0,84,103
+benchmark-runs-warm-thinking-on-150/gemma4-e2b-it-qat-warm-thinking-on-150.jsonl,150,13,8,60,69,14.0,46.0,15,9,85,41,16.0,27.3,79,34,31,6,0,16,0,87,107

@@ -1,0 +1,27 @@
+{
+  "archive": "judge-panel-v1-raw-judgments.tar.gz",
+  "archive_sha256": "c5b28709b73dab2daee4f79cb51c9c2a56906199f6c67c7973c6e24bb4bfc900",
+  "members": [
+    {
+      "member": "openai/judgments.jsonl",
+      "bytes": 6153429,
+      "sha256": "e7ebba7b7a1e8ee5585ee13a65a5a6d21bfcf360e9c3c6f45400419f058982fe"
+    },
+    {
+      "member": "openai/severity.jsonl",
+      "bytes": 193733,
+      "sha256": "a6f04de9b21e6c2bd8df4d44a46afd6204c4fa91d95424a05eedebf3be0592b2"
+    },
+    {
+      "member": "jev/judgments.jsonl",
+      "bytes": 4530620,
+      "sha256": "19c3f8454a4d4123fbd874ba94d38fcda5257a516d0ae1a0b633c540ad6b0bb4"
+    },
+    {
+      "member": "jev/severity.jsonl",
+      "bytes": 58377,
+      "sha256": "2cccf86c366da6e27d418025636b4bf4b11990c90599894e453397d434f8409b"
+    }
+  ],
+  "restore_directory": "benchmarks/judge-panel-v1"
+}

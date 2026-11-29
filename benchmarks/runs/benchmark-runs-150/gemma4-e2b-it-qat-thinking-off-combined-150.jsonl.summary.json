@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-27T21:29:21.664484+00:00",
+  "finished_at_utc": "2026-11-27T21:30:08.476734+00:00",
+  "backend": "ollama",
+  "requested_model": "gemma4:e2b-it-qat",
+  "request_path": "request.sh",
+  "workers": 1,
+  "thinking_mode": "off",
+  "request_helper_sha256": "cba5ff8d008cc2e4ecbb9b53d309a702c2a8d33e711e1903d63fd80f3bc264f0",
+  "benchmark_script_sha256": "3aacc4bf7c8552f1d369f97f883229b079ec1ab9d3bad8e763932417dee9549b",
+  "dataset_sha256": "423c24a551b7532983b9ad6d0366b1226e4d0f716d8b1977068e4a32df45ec97",
+  "system_message_sha256": "85399cd2b48ead82307bf199b2bab2623e895f4c956869f2eb46613cfdbc5448",
+  "expected_prompts": 150,
+  "attempted_prompts": 150,
+  "successful_prompts": 150,
+  "failed_prompts": 0,
+  "five_line_responses": 77,
+  "median_duration_ms": 296.9,
+  "categories": {
+    "archives": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 2
+    },
+    "complex-typos": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 4
+    },
+    "containers": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 6
+    },
+    "data": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 3
+    },
+    "files": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 6
+    },
+    "git": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 4
+    },
+    "malformed": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 8
+    },
+    "network": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 6
+    },
+    "permissions": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 3
+    },
+    "processes": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 5
+    },
+    "shell": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 4
+    },
+    "text": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 4
+    },
+    "typos": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 5
+    },
+    "vague": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 9
+    },
+    "vague-context": {
+      "total": 10,
+      "successful": 10,
+      "five_lines": 8
+    }
+  },
+  "semantic_correctness_evaluated": false,
+  "suggestions_executed": false
+}

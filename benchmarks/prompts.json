@@ -208,5 +208,20 @@
       "How do I check this?\nserver = {\"host\": \"localhost\", \"port\": 8080}\n# service starts but requests fail",
       "Something seems slow:\n$ ps -eo pid,pcpu,comm --sort=-pcpu | head\n1234 95.2 python3"
     ]
+  },
+  {
+    "category": "complex-typos",
+    "prompts": [
+      "lst al hidn fls in curent dirctry plz",
+      "fnid pythn skripts chnged lst wk in subdirz",
+      "shw git brnch an unstaged chnages plss",
+      "serch errrs in loggs ignr case an shw cntxt",
+      "displae disk usag sortrd bigest folddrs",
+      "lst runnng dockr contanrs wid port mapings",
+      "prty prnt jsn frm config fle to scren",
+      "cnt uniqe lins in namess txt sortrd by freq",
+      "extrct tar gz archve into a new foldr",
+      "kil procces lisning on port 8080 but frst shw pid"
+    ]
   }
 ]

@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-28",
+  "endpoint": "http://127.0.0.1:11436",
+  "runtime": "0.18.0",
+  "device": "cpu",
+  "threads": 12,
+  "max_loaded_models": 1,
+  "service": "ollaya-cpu.service",
+  "models": [
+    {
+      "name": "jeb:4b",
+      "model": "jeb:4b",
+      "modified_at": "2026-11-28T17:24:57.954536466Z",
+      "size": 4610598339,
+      "digest": "4aba27707f6f4ba6f116710a0d05743220e5a5819b8826a9bd32385d0d9df2ff",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "jebadiah",
+        "families": [
+          "jebadiah"
+        ],
+        "parameter_size": "4B",
+        "quantization_level": "Q8_0"
+      }
+    },
+    {
+      "name": "winnow:12b",
+      "model": "winnow:12b",
+      "modified_at": "2026-11-28T17:19:58.254414782Z",
+      "size": 12669660829,
+      "digest": "8d72fee0e5f92a625cdb85ae4f6abdc024c9e6f124a0ca67e64522c3f24c47ce",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "winnow",
+        "families": [
+          "winnow"
+        ],
+        "parameter_size": "12B",
+        "quantization_level": "Q8_0"
+      }
+    },
+    {
+      "name": "pplx-decider:flash",
+      "model": "pplx-decider:flash",
+      "modified_at": "2026-11-28T17:14:21.944989233Z",
+      "size": 9111260554,
+      "digest": "e403f9b1f0ac01129919433e754f66b8718ff76a61055eb841ec4f969173fd40",
+      "details": {
+        "parent_model": "",
+        "format": "onnx",
+        "family": "pplx",
+        "families": [
+          "pplx"
+        ],
+        "parameter_size": "4B",
+        "quantization_level": "F32"
+      }
+    }
+  ]
+}

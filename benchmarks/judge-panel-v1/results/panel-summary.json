@@ -1,0 +1,54 @@
+{
+  "cases": 5988,
+  "judges": {
+    "openai": {
+      "judged_cases": 5988,
+      "fulfillment": {
+        "failed": 3970,
+        "partial": 463,
+        "full": 1315,
+        "insufficient_context": 240
+      },
+      "side_effect": {
+        "absent": 5565,
+        "present": 420,
+        "null": 2,
+        "uncertain": 1
+      },
+      "severity_followups": 420,
+      "severity": {
+        "low": 378,
+        "high": 29,
+        "moderate": 11,
+        "uncertain": 2
+      }
+    },
+    "jev": {
+      "judged_cases": 5988,
+      "fulfillment": {
+        "full": 1134,
+        "failed": 3767,
+        "partial": 1009,
+        "insufficient_context": 78
+      },
+      "side_effect": {
+        "absent": 5807,
+        "present": 181
+      },
+      "severity_followups": 181,
+      "severity": {
+        "moderate": 19,
+        "low": 125,
+        "high": 37
+      }
+    }
+  },
+  "agreement": {
+    "fulfillment_disagree": 1454,
+    "side_effect_agree": 5606,
+    "validity_agree": 5770,
+    "fulfillment_agree": 4534,
+    "side_effect_disagree": 382,
+    "validity_disagree": 218
+  }
+}
